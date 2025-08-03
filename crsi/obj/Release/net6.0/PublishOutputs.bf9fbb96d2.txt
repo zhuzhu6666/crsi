@@ -1,0 +1,4 @@
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\bin\Release\net6.0\publish\crsi.dll
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\bin\Release\net6.0\publish\crsi.deps.json
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\bin\Release\net6.0\publish\crsi.pdb
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\bin\Release\net6.0\publish\cAlgo.API.dll
