@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "5oSG1Y/bk6OK+Il6fOiNBQV3Z6ffoxBLw+GtBbJczwIjfF2el2z1hyl7Gq1qMJRFYwNrEaIYhrfckXe0RxiPyQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\zhuw3\\Documents\\cAlgo\\Sources\\Indicators\\crsi\\crsi\\crsi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zhuw3\\.nuget\\packages\\ctrader.automate\\1.0.13\\ctrader.automate.1.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}

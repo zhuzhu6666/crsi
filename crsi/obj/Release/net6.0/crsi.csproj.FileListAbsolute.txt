@@ -1,0 +1,11 @@
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\bin\Release\net6.0\crsi.deps.json
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\bin\Release\net6.0\crsi.dll
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\bin\Release\net6.0\ref\crsi.dll
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\bin\Release\net6.0\crsi.pdb
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\obj\Release\net6.0\crsi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\obj\Release\net6.0\crsi.AssemblyInfoInputs.cache
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\obj\Release\net6.0\crsi.AssemblyInfo.cs
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\obj\Release\net6.0\crsi.csproj.CoreCompileInputs.cache
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\obj\Release\net6.0\crsi.dll
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\obj\Release\net6.0\ref\crsi.dll
+C:\Users\zhuw3\Documents\cAlgo\Sources\Indicators\crsi\crsi\obj\Release\net6.0\crsi.pdb
